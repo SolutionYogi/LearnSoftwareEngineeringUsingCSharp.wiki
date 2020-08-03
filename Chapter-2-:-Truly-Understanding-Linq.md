@@ -40,3 +40,52 @@
 			var evenNumbers = numbers.Where(x => x % 2 == 0);
 		}
 	}
+
+
+
+IEnumerable<T> : 'Marker Interface'
+
+	IEnumerator<T> GetEnumerator();
+
+	Type represents a stream of T. Infite stream. 
+	
+	
+IEnumerator<T>
+		
+	bool MoveNext(); //Is there another item to iterate over?
+	
+	Property = T Current
+	
+	Reset
+	
+	
+List<T> : IEnumerable<T>
+
+Stack<T> : IEnumerable<T>
+
+Queue<T> : IEnumerable<T>	
+
+	A type can express that you can enumerate OVER me as one notion.
+	v/s HOW TO actually enumerate. 
+	
+	IEnumerable<T>
+	
+		CONSUME twice. 
+		
+		
+		var people = GetPeople(); // IEnumerable<Person>
+		
+		var nyPeople = people.Where(x = x.City == NYC");
+		var njPeople = people.Where(x => x.State = "NJ");
+		
+		
+FUNCTIONAL PROGRAMMING : FUNCTIONs that produces values. 
+
+f(n) = n * 2; //PURE FUNCTION. NEVER ALTERS STATE. 
+
+public int Double(int i)
+{
+	return i * 2;
+}
+		
+		
