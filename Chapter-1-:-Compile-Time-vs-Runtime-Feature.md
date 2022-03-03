@@ -21,6 +21,8 @@ For memory management, .NET Framework offers 'Garbage Collector.' GC is per proc
 
 INSERT DIAGRAM HERE on C# Code -> C# Compiler -> MSIL -> RunTime -> JIT Compiler -> Native Code. 
 
+![MSIL](https://user-images.githubusercontent.com/62342400/156604348-ea6da407-7322-44ed-a567-bd9c26e52e4d.png)
+
 By introducing the 'MSIL' abstraction, you can write different languages targeting the same runtime.
 
 The original .NET Framework/runtime was designed with Windows in mind. 
