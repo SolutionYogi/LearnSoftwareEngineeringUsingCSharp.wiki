@@ -1,4 +1,5 @@
 Date: 2020-07-25
+The video is now available here: https://youtu.be/O6OWl98QYY4
 
 We talked about different levels of programming languages, this is my classification, for the official generations see: https://en.wikipedia.org/wiki/Programming_language_generations
 
@@ -16,6 +17,8 @@ The goal of evolving languages is to let you express logic using human construct
 
 For Level 0/1/2, the compiler will produce assembly code that OS can run directly.
 For C#, the compiler will produce 'MSIL,' which can run as long as .NET runtime is present. 
+ 
+I want to highlight the addition on why the C# compiler doesn't generate machine code directly. Let's say you have M number of languages in the .NET world, and you would like to target N number of platforms (e.g., Windows/Linux/Mac), if every compiler writes code for the target platform, you will have to write M * N compilers. By introducing MSIL, all language 'language' compilers target MSIL, and someone can write compilers from MSIL to native code so that you will end up with M + N compilers instead of M * N. 
 
 For memory management, .NET Framework offers 'Garbage Collector.' GC is per process and not single GC per machine. 
 
